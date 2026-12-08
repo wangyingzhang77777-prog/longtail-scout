@@ -1,0 +1,137 @@
+{
+  "description": "Recorded real API responses captured 2026-12-08 for tests and offline demo. Onchain responses come from CoinGecko's public GeckoTerminal mirror (same schema/dataset as CoinGecko onchain API); classic responses from the public CoinGecko API. Re-record with an Analyst key before judging demos if fresher data is wanted.",
+  "routes": [
+    {
+      "match": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info$",
+      "file": "gt_bonk_info.json",
+      "fetched_at": "2026-12-08T06:30:00Z",
+      "source_url": ""
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263$",
+      "file": "gt_bonk_token.json",
+      "fetched_at": "2026-12-08T06:34:46.832880+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263?include=top_pools"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools$",
+      "file": "gt_bonk_pools.json",
+      "fetched_at": "2026-12-08T06:34:56.107404+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/pools?page=1"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/info$",
+      "file": "gt_wif_info.json",
+      "fetched_at": "2026-12-08T06:34:49.856285+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/info"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm$",
+      "file": "gt_wif_token.json",
+      "fetched_at": "2026-12-08T06:56:55.131772+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm?include=top_pools"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/info$",
+      "file": "gt_popcat_info.json",
+      "fetched_at": "2026-12-08T06:34:53.139448+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/info"
+    },
+    {
+      "match": "/onchain/networks/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9/ohlcv/hour$",
+      "file": "gt_bonk_pool_ohlcv_hour.json",
+      "fetched_at": "2026-12-08T06:30:00Z",
+      "source_url": ""
+    },
+    {
+      "match": "/onchain/networks/solana/new_pools$",
+      "file": "gt_new_pools.json",
+      "fetched_at": "2026-12-08T06:34:59.341201+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?include=base_token,dex&page=1"
+    },
+    {
+      "match": "/onchain/networks/solana/trending_pools$",
+      "file": "gt_trending_pools.json",
+      "fetched_at": "2026-12-08T06:56:45.899912+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?include=base_token,dex"
+    },
+    {
+      "match": "/onchain/search/pools$",
+      "file": "gt_search_bonk.json",
+      "fetched_at": "2026-12-08T06:35:02.780223+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/search/pools?query=BONK&network=solana"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/multi/",
+      "file": "gt_multi.json",
+      "fetched_at": "2026-12-08T06:35:05.900771+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/multi/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263,EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm"
+    },
+    {
+      "match": "^/ping$",
+      "file": "cg_ping.json",
+      "fetched_at": "2026-12-08T06:35:09.209915+00:00",
+      "source_url": "https://api.coingecko.com/api/v3/ping"
+    },
+    {
+      "match": "^/coins/bonk$",
+      "file": "cg_coin_bonk.json",
+      "fetched_at": "2026-12-08T06:56:48.996207+00:00",
+      "source_url": "https://api.coingecko.com/api/v3/coins/bonk?localization=false&tickers=false&market_data=false&community_data=false&developer_data=false"
+    },
+    {
+      "match": "^/coins/categories$",
+      "file": "cg_categories.json",
+      "fetched_at": "2026-12-08T06:35:12.240408+00:00",
+      "source_url": "https://api.coingecko.com/api/v3/coins/categories"
+    },
+    {
+      "match": "^/coins/markets$",
+      "file": "cg_markets_cat.json",
+      "fetched_at": "2026-12-08T06:35:15.689404+00:00",
+      "source_url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-meme-coins&order=market_cap_desc&per_page=10&page=1"
+    },
+    {
+      "match": "^/simple/price$",
+      "file": "cg_simple_price_sol.json",
+      "fetched_at": "2026-12-08T06:56:51.853679+00:00",
+      "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/14fu8nD32gXwjHgoKMziwdVHbz1taxpzwQtL3AJLbonk$",
+      "file": "gt_newpool_14fu8n_token.json",
+      "fetched_at": "2026-12-08T06:57:08.196064+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/14fu8nD32gXwjHgoKMziwdVHbz1taxpzwQtL3AJLbonk?include=top_pools"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/14fu8nD32gXwjHgoKMziwdVHbz1taxpzwQtL3AJLbonk/info$",
+      "file": "gt_newpool_14fu8n_info.json",
+      "fetched_at": "2026-12-08T06:57:11.281076+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/14fu8nD32gXwjHgoKMziwdVHbz1taxpzwQtL3AJLbonk/info"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/44z3wuo5QvEwsAMWoaXqsaCquxCB7LKg2nkGB3Yfzrkg$",
+      "file": "gt_newpool_44z3wu_token.json",
+      "fetched_at": "2026-12-08T06:57:14.430046+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/44z3wuo5QvEwsAMWoaXqsaCquxCB7LKg2nkGB3Yfzrkg?include=top_pools"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/44z3wuo5QvEwsAMWoaXqsaCquxCB7LKg2nkGB3Yfzrkg/info$",
+      "file": "gt_newpool_44z3wu_info.json",
+      "fetched_at": "2026-12-08T06:57:17.693941+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/44z3wuo5QvEwsAMWoaXqsaCquxCB7LKg2nkGB3Yfzrkg/info"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr$",
+      "file": "gt_newpool_7MGtEU_token.json",
+      "fetched_at": "2026-12-08T06:57:21.113650+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr?include=top_pools"
+    },
+    {
+      "match": "/onchain/networks/solana/tokens/7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr/info$",
+      "file": "gt_newpool_7MGtEU_info.json",
+      "fetched_at": "2026-12-08T06:57:24.498259+00:00",
+      "source_url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/7MGtEUHo9BeZ91iYD3zEZvJh7ptUs92tVrciycv2swsr/info"
+    }
+  ]
+}
