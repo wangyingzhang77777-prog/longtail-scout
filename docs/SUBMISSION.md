@@ -41,7 +41,7 @@ All analyzed assets are Solana SPL tokens, pools, holders, and wallets via CoinG
 Python standard library only — zero third-party dependencies. `python3 -m longtail_scout doctor | dd BONK | scout | wallet <address> | brief`. 18/18 unit tests pass. New project built from scratch during the hackathon window starting 2026-12-08.
 
 ### Links (fill at submission)
-- GitHub repo: [待 Wang 确认仓库名后推送]
+- GitHub repo: https://github.com/wangyingzhang77777-prog/longtail-scout
 - Demo video: [最终版链接，API key 到账后重渲染上传]
 
 ## X build-in-public 草稿（发帖需 Wang 点头，走他的 Chrome 发）
@@ -66,7 +66,7 @@ Demo + repo dropping before the Dec 16 deadline. @coingecko_api @superteam
 - [ ] API key 到账 → 切正式 key 重跑 dd/scout/wallet/brief，确认报告来源标签为 CoinGecko API（非 dev mode）
 - [ ] 重生成 4 张截图 + 重渲染演示视频（流水线已就绪，约 5 分钟）
 - [ ] 确认仓库无真实 key（只有 .env.example 类示例），18/18 测试通过
-- [ ] Wang 确认仓库名 → 推送 GitHub 公开仓库
+- [x] Wang 确认仓库名 → 已推送 GitHub 公开仓库（2026-12-08）
 - [ ] 上传演示视频（YouTube/Loom 等公开链接）
 - [ ] Superteam 填投稿：粘贴上方文案 + 仓库/视频链接 + 绑好的钱包
 - [ ] X 发 build-in-public 串（Wang 点头后 Muse 在其 Chrome 发）
