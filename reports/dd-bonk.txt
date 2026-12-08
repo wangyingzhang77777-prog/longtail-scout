@@ -1,0 +1,96 @@
+Due-diligence memo — Bonk
+Bonk · Solana mint DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 · mode: public dev mode (no API key)
+Generated 2026-12-08T07:17:30Z UTC · Market & onchain data powered by CoinGecko API.
+
+## Token resolution
+Query 'BONK' matched 5 Solana tokens. Selection is verification-aware (exact symbol match, CoinGecko listing / GT verification, GT Score, then liquidity) because look-alike tokens can fake deep pools. Ranked candidates:
+Symbol   | Verified/listed | GT Score | Aggregate liquidity | Token address                               
+---------+-----------------+----------+---------------------+---------------------------------------------
+Bonk     | yes             | 56.9     | $708.0K             | DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+Bonk     | no              | 46.0     | $1.73M              | BonkUg9t46HnxF4erZzmnB4Ae6oEcDS4V66zqUoUhwWY
+BERN     | yes             | 70.9     | $239.3K             | CKfatsPMUf8SkiURsDXs7eK6GWb4Jsd6UDbs7twMCWxo
+LetsBONK | yes             | 66.2     | $83.0K              | CDBdbNqmrLu1PcgjrFG52yxg71QnFhBZcUE6PSFdbonk
+BONKAI   | yes             | 56.4     | $34.5K              | hqYtLoxviwGENvogcJ5324YTbYqW5H9LHtmQu5Jbonk 
+
+## Snapshot
+Price: $0.0000019421 [S1]
+Market cap: $170.90M [S1]
+Fully diluted valuation: $170.90M [S1]
+Total DEX liquidity: $1.30M [S1]
+24h volume (all pools): $912.9K [S1]
+24h price change (top pool): -0.21% [S1]
+1h / 6h change: -0.17% / +0.30% [S1]
+CoinGecko coin id: bonk [S2]
+Explorer: https://solscan.io/token/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263
+
+## Safety flags
+Mint authority: renounced [S2]
+Freeze authority: renounced [S2]
+Honeypot flag: unknown [S2]
+GT Score: 56.9/100 [S2]
+GT verified: True [S2]
+Developer holding: 0.00% [S2]
+Independent Solana RPC verification [S4]: mint authority renounced, freeze authority renounced, decimals 5. RPC and CoinGecko agree.
+
+## Holder concentration
+Holder count: 1,015,283 [S2]
+Top 10 wallets: 41.05% [S2]
+Wallets 11–20: 9.96% [S2]
+Wallets 21–40: 11.30% [S2]
+All other wallets: 37.68% [S2]
+Per-wallet holder list needs the Analyst top_holders endpoint; distribution above is from token info.
+
+## Liquidity pools
+Top pools by liquidity [S1]
+Pool        | DEX     | Liquidity | 24h volume | 24h change | Age    | Buys/Sells 24h
+------------+---------+-----------+------------+------------+--------+---------------
+Bonk / SOL  | orca    | $187.2K   | $402.8K    | -0.21%     | 221.3d | 6,774/7,593   
+Bonk / USDC | meteora | $186.5K   | $181.4K    | -1.16%     | 221.3d | 1,157/1,248   
+Bonk / USDC | zerofi  | $62.1K    | $153.0K    | -0.28%     | 174.5d | 923/1,009     
+
+## Price action (24h, hourly)
+Top-pool hourly closes, last 24h [S3]
+24h high: $0.0000020238 [S3]
+24h low: $0.0000019078 [S3]
+Drawdown from 24h high: -4.02% [S3]
+24h change (open→close): -0.56% [S3]
+
+## Comparables
+Category peers from CoinGecko category 'Solana Meme' (top 10 by market cap) [S6]. Subject token: Bonk at $170.90M market cap.
+Symbol            | Price         | Market cap | 24h volume | 24h change
+------------------+---------------+------------+------------+-----------
+TRUMP             | $0.7572       | $230.10M   | $75.14M    | +1.74%    
+PENGU             | $0.00338364   | $212.70M   | $48.27M    | -4.94%    
+BONK ← this token | $0.00000194   | $170.87M   | $20.23M    | -0.13%    
+WIF               | $0.1239       | $123.75M   | $31.64M    | -1.58%    
+USELESS           | $0.0814       | $81.42M    | $8.09M     | +2.01%    
+FARTCOIN          | $0.0603       | $60.31M    | $9.20M     | -1.43%    
+DOG               | $0.00059741   | $59.74M    | $402.5K    | -4.98%    
+MELANIA           | $0.0437       | $43.69M    | $4.63M     | +2.59%    
+BABYDOGE          | $0.0000000002 | $39.70M    | $1.04M     | -2.42%    
+BAN               | $0.0377       | $37.68M    | $1.02M     | -1.93%    
+
+## Safety score & verdict
+Safety score: 87.7/100 — Lower risk (9/9 factors scored)
+  Liquidity depth: 20/20 — total DEX liquidity $1.30M across tracked pools
+  Mint authority: 10/10 — authority renounced (reported as 'no')
+  Freeze authority: 10/10 — authority renounced (reported as 'no')
+  Holder concentration: 7/15 — top 10 wallets hold 41.1% of supply, 1,015,283 holders
+  GT Score (CoinGecko): 5.7/10 — GT Score 56.9/100 (pool health, activity, holder quality composite)
+  Track record (pool age): 10/10 — oldest tracked pool is 221.3d old
+  Volume/liquidity turnover: 10/10 — 24h volume $912.9K is 0.70x total liquidity $1.30M
+  Buy/sell flow balance: 8/8 — top pool 24h: 6,774 buys vs 7,593 sells (47% buys)
+  24h drawdown from high: 7/7 — price is -4.02% below the 24h high (hourly OHLCV, top pool)
+Bonk scores 87.7/100 (lower risk) under LongTail Scout's transparent rule set (9/9 factors scored).
+Watch items:
+- Top-10 concentration is elevated — watch large-wallet moves.
+
+## Sources
+[S1] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 · fetched 2026-12-08T07:17:26Z
+[S2] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263/info · fetched 2026-12-08T07:17:28Z
+[S3] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9/ohlcv/hour · fetched 2026-12-08T07:17:30Z
+[S4] Solana JSON-RPC (read-only) · getAccountInfo via https://api.mainnet-beta.solana.com · fetched 2026-12-08T07:17:30Z
+[S5] CoinGecko API (public, no key) · GET /coins/bonk · fetched 2026-12-08T07:17:32Z
+[S6] CoinGecko API (public, no key) · GET /coins/markets · fetched 2026-12-08T07:17:36Z
+
+LongTail Scout is a research tool, not financial advice. Scores are rule-based heuristics over public market data; always verify contract addresses and do your own research before trading.

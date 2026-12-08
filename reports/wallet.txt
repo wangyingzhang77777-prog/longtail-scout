@@ -1,0 +1,25 @@
+Wallet exposure watch
+Solana wallet BcrwiTbdjVqg93f2LvDcDXdQUgGe1s9UCX99LdNGnehi · read-only analysis · mode: public dev mode (no API key)
+Generated 2026-12-08T07:08:37Z UTC · Market & onchain data powered by CoinGecko API.
+
+## Exposure summary
+Data path: Solana RPC token accounts + CoinGecko multi-token pricing. Read-only — no transactions were signed or sent.
+Total priced value: $22.11
+Long-tail exposure: $0.00 (0.0% of wallet)
+Positions (priced / unpriced): 1 / 0
+Largest position: SOL — $22.11 (100.0%)
+Value-weighted safety score (long tail): n/a
+
+## Positions
+Token | Class | Value  | Share  | Price    | Liquidity | Score | Flags / exit risk
+------+-------+--------+--------+----------+-----------+-------+------------------
+SOL   | major | $22.11 | 100.0% | $59.8809 | n/a       | —     |                  
+
+## Risk notes
+- Single-position concentration: SOL is 100% of value.
+
+## Sources
+[S1] Solana JSON-RPC (read-only) · getTokenAccountsByOwner + getBalance via https://api.mainnet-beta.solana.com · fetched 2026-12-08T07:08:39Z
+[S2] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/multi/So11111111111111111111111111111111111111112 · fetched 2026-12-08T07:08:40Z
+
+LongTail Scout is a research tool, not financial advice. Scores are rule-based heuristics over public market data; always verify contract addresses and do your own research before trading.

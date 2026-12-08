@@ -1,0 +1,88 @@
+Due-diligence memo — POPCAT
+POPCAT · Solana mint 7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr · mode: public dev mode (no API key)
+Generated 2026-12-08T07:15:49Z UTC · Market & onchain data powered by CoinGecko API.
+
+## Snapshot
+Price: $0.0242 [S1]
+Market cap: $23.76M [S1]
+Fully diluted valuation: $23.76M [S1]
+Total DEX liquidity: $4.10M [S1]
+24h volume (all pools): $150.8K [S1]
+24h price change (top pool): -0.36% [S1]
+1h / 6h change: +0.61% / +0.99% [S1]
+CoinGecko coin id: popcat [S2]
+Explorer: https://solscan.io/token/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr
+
+## Safety flags
+Mint authority: renounced [S2]
+Freeze authority: renounced [S2]
+Honeypot flag: unknown [S2]
+GT Score: 89.2/100 [S2]
+GT verified: True [S2]
+Developer holding: 0.00% [S2]
+Independent Solana RPC verification [S4]: mint authority renounced, freeze authority renounced, decimals 9. RPC and CoinGecko agree.
+
+## Holder concentration
+Holder count: 137,153 [S2]
+Top 10 wallets: 41.62% [S2]
+Wallets 11–20: 12.04% [S2]
+Wallets 21–40: 12.60% [S2]
+All other wallets: 33.74% [S2]
+Per-wallet holder list needs the Analyst top_holders endpoint; distribution above is from token info.
+
+## Liquidity pools
+Top pools by liquidity [S1]
+Pool             | DEX     | Liquidity | 24h volume | 24h change | Age     | Buys/Sells 24h
+-----------------+---------+-----------+------------+------------+---------+---------------
+POPCAT / SOL     | raydium | $1.97M    | $109.2K    | -0.36%     | 1091.4d | 684/692       
+POPCAT / USDC    | raydium | $438.1K   | $40.5K     | -0.40%     | 1090.3d | 792/1,173     
+POPCAT / Coinomi | orca    | $42.0K    | $278.87    | +0.35%     | 382.0d  | 98/26         
+
+## Price action (24h, hourly)
+Top-pool hourly closes, last 24h [S3]
+24h high: $0.0248 [S3]
+24h low: $0.0235 [S3]
+Drawdown from 24h high: -2.13% [S3]
+24h change (open→close): +0.48% [S3]
+
+## Comparables
+Category peers from CoinGecko category 'Solana Meme' (top 10 by market cap) [S6]. Subject token: POPCAT at $23.76M market cap.
+Symbol   | Price         | Market cap | 24h volume | 24h change
+---------+---------------+------------+------------+-----------
+TRUMP    | $0.7579       | $230.29M   | $74.78M    | +1.94%    
+PENGU    | $0.00338783   | $212.95M   | $48.22M    | -4.77%    
+BONK     | $0.00000194   | $170.97M   | $20.27M    | +0.05%    
+WIF      | $0.124        | $123.89M   | $31.82M    | -1.38%    
+USELESS  | $0.0815       | $81.53M    | $8.12M     | +2.10%    
+FARTCOIN | $0.0604       | $60.36M    | $9.27M     | -1.31%    
+DOG      | $0.0005981    | $59.73M    | $374.7K    | -4.91%    
+MELANIA  | $0.0437       | $43.70M    | $4.67M     | +2.73%    
+BABYDOGE | $0.0000000002 | $39.72M    | $1.01M     | -2.34%    
+BAN      | $0.0379       | $37.86M    | $2.40M     | -1.84%    
+
+## Safety score & verdict
+Safety score: 84.9/100 — Lower risk (9/9 factors scored)
+  Liquidity depth: 20/20 — total DEX liquidity $4.10M across tracked pools
+  Mint authority: 10/10 — authority renounced (reported as 'no')
+  Freeze authority: 10/10 — authority renounced (reported as 'no')
+  Holder concentration: 7/15 — top 10 wallets hold 41.6% of supply, 137,153 holders
+  GT Score (CoinGecko): 8.9/10 — GT Score 89.2/100 (pool health, activity, holder quality composite)
+  Track record (pool age): 10/10 — oldest tracked pool is 1091.4d old
+  Volume/liquidity turnover: 4/10 — 24h volume $150.8K is 0.04x total liquidity $4.10M
+  Buy/sell flow balance: 8/8 — top pool 24h: 684 buys vs 692 sells (50% buys)
+  24h drawdown from high: 7/7 — price is -2.13% below the 24h high (hourly OHLCV, top pool)
+  ⚠ STAGNANT: 24h volume under 5% of liquidity — little real trading interest.
+POPCAT scores 84.9/100 (lower risk) under LongTail Scout's transparent rule set (9/9 factors scored).
+- STAGNANT: 24h volume under 5% of liquidity — little real trading interest.
+Watch items:
+- Top-10 concentration is elevated — watch large-wallet moves.
+
+## Sources
+[S1] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr · fetched 2026-12-08T07:15:45Z
+[S2] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr/info · fetched 2026-12-08T07:15:47Z
+[S3] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/pools/FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo/ohlcv/hour · fetched 2026-12-08T07:15:49Z
+[S4] Solana JSON-RPC (read-only) · getAccountInfo via https://api.mainnet-beta.solana.com · fetched 2026-12-08T07:15:49Z
+[S5] CoinGecko API (public, no key) · GET /coins/popcat · fetched 2026-12-08T07:15:51Z
+[S6] CoinGecko API (public, no key) · GET /coins/markets · fetched 2026-12-08T07:15:55Z
+
+LongTail Scout is a research tool, not financial advice. Scores are rule-based heuristics over public market data; always verify contract addresses and do your own research before trading.

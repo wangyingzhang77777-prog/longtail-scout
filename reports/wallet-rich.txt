@@ -1,0 +1,163 @@
+Wallet exposure watch
+Solana wallet MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa · read-only analysis · mode: public dev mode (no API key)
+Generated 2026-12-08T07:35:43Z UTC · Market & onchain data powered by CoinGecko API.
+
+## Exposure summary
+Data path: Solana RPC token accounts + CoinGecko multi-token pricing. Read-only — no transactions were signed or sent.
+Total priced value: $34.21M
+Long-tail exposure: $13.38M (39.1% of wallet)
+Positions (priced / unpriced): 536 / 2084
+Largest position: USDC — $10.86M (31.8%)
+Value-weighted safety score (long tail): 66.7/100
+
+## Positions
+Top 25 of 536 priced positions by value
+Token    | Class     | Value   | Share | Price         | Liquidity | Score | Flags / exit risk                                                              
+---------+-----------+---------+-------+---------------+-----------+-------+--------------------------------------------------------------------------------
+USDC     | major     | $10.86M | 31.8% | $0.9976       | $293.54M  | —     |                                                                                
+SOL      | major     | $7.18M  | 21.0% | $59.635       | $16.05B   | —     |                                                                                
+USDT     | major     | $2.77M  | 8.1%  | $0.9975       | $91.34M   | —     |                                                                                
+WETH     | long-tail | $1.91M  | 5.6%  | $1,437.7484   | $2.20M    | 67.6  | MINT_ACTIVE, CONCENTRATED_TOP10; position is 87% of liquidity                  
+JLP      | long-tail | $1.51M  | 4.4%  | $3.2726       | $3.07M    | 55.9  | MINT_ACTIVE, FREEZE_ACTIVE, CONCENTRATED_TOP10; position is 49% of liquidity   
+HYPER    | long-tail | $953.7K | 2.8%  | $0.0002384345 | $3.21     | 33.8  | THIN_LIQUIDITY, CONCENTRATED_TOP10, STAGNANT; position is >10,000% of liquidity
+cbBTC    | long-tail | $709.0K | 2.1%  | $47,574.9862  | $8.96M    | 76.6  | CONCENTRATED_TOP10; position is 8% of liquidity                                
+PUMP     | long-tail | $625.6K | 1.8%  | $0.0023470617 | $13.85M   | 82.5  | CONCENTRATED_TOP10                                                             
+USELESS  | long-tail | $340.9K | 1.0%  | $0.0816       | $2.11M    | 87.6  | position is 16% of liquidity                                                   
+ANT      | long-tail | $319.0K | 0.9%  | $117.4343     | $2.76M    | 64.2  | MINT_ACTIVE, FREEZE_ACTIVE, WASH_RISK; position is 12% of liquidity            
+JUP      | long-tail | $296.8K | 0.9%  | $0.2012       | $3.12M    | 86.0  | CONCENTRATED_TOP10; position is 9% of liquidity                                
+TRUMP    | long-tail | $256.7K | 0.8%  | $0.7558       | $4.31M    | 82.5  | CONCENTRATED_TOP10; position is 6% of liquidity                                
+Fartcoin | long-tail | $242.3K | 0.7%  | $0.0598       | $4.31M    | 92.0  | position is 6% of liquidity                                                    
+HYPE     | long-tail | $235.5K | 0.7%  | $58.894       | $3.91M    | 80.3  | MINT_ACTIVE; position is 6% of liquidity                                       
+RAY      | long-tail | $224.9K | 0.7%  | $1.19         | $6.74M    | 83.3  | CONCENTRATED_TOP10                                                             
+wNEAR    | long-tail | $217.5K | 0.6%  | $3.0032       | $1.81M    | —     | position is 12% of liquidity                                                   
+MU       | long-tail | $214.4K | 0.6%  | $697.3197     | $3.02M    | —     | position is 7% of liquidity                                                    
+SNDKx    | long-tail | $198.0K | 0.6%  | $742.8159     | $4.8K     | —     | position is 4158% of liquidity                                                 
+NVDA     | long-tail | $192.6K | 0.6%  | $133.996      | $927.1K   | —     | position is 21% of liquidity                                                   
+SPCXx    | long-tail | $190.5K | 0.6%  | $128.3171     | $2.12M    | —     | position is 9% of liquidity                                                    
+EURC     | long-tail | $180.2K | 0.5%  | $1.0866       | $401.7K   | —     | position is 45% of liquidity                                                   
+SPCX     | long-tail | $165.6K | 0.5%  | $130.6595     | $4.35M    | —     |                                                                                
+USD1     | long-tail | $162.4K | 0.5%  | $0.9949       | $21.76M   | —     |                                                                                
+USDG     | long-tail | $161.2K | 0.5%  | $0.9994       | $16.22M   | —     |                                                                                
+SPYx     | long-tail | $154.0K | 0.5%  | $727.5174     | $2.51M    | —     | position is 6% of liquidity                                                    
+
+## Risk notes
+- TRUMP: CONCENTRATED_TOP10 — Top 10 wallets hold 50%+ of supply — a few wallets can crash the price.
+- JLP: MINT_ACTIVE — Mint authority is still active — supply can be inflated by the authority holder.
+- JLP: FREEZE_ACTIVE — Freeze authority is still active — token accounts can be frozen.
+- JLP: CONCENTRATED_TOP10 — Top 10 wallets hold 50%+ of supply — a few wallets can crash the price.
+- HYPE: MINT_ACTIVE — Mint authority is still active — supply can be inflated by the authority holder.
+- WETH: MINT_ACTIVE — Mint authority is still active — supply can be inflated by the authority holder.
+- WETH: CONCENTRATED_TOP10 — Top 10 wallets hold 50%+ of supply — a few wallets can crash the price.
+- RAY: CONCENTRATED_TOP10 — Top 10 wallets hold 50%+ of supply — a few wallets can crash the price.
+- JUP: CONCENTRATED_TOP10 — Top 10 wallets hold 50%+ of supply — a few wallets can crash the price.
+- cbBTC: CONCENTRATED_TOP10 — Top 10 wallets hold 50%+ of supply — a few wallets can crash the price.
+- HYPER: THIN_LIQUIDITY — Total DEX liquidity under $10K — exits can move the price sharply.
+- HYPER: CONCENTRATED_TOP10 — Top 10 wallets hold 50%+ of supply — a few wallets can crash the price.
+- HYPER: STAGNANT — 24h volume under 5% of liquidity — little real trading interest.
+- PUMP: CONCENTRATED_TOP10 — Top 10 wallets hold 50%+ of supply — a few wallets can crash the price.
+- ANT: MINT_ACTIVE — Mint authority is still active — supply can be inflated by the authority holder.
+- ANT: FREEZE_ACTIVE — Freeze authority is still active — token accounts can be frozen.
+- ANT: WASH_RISK — 24h volume over 10x liquidity — possible wash trading.
+- TRUMP: position equals 6% of the token's total DEX liquidity — a full exit would likely move the price.
+- RENDER: position equals 25% of the token's total DEX liquidity — a full exit would likely move the price.
+- W: position equals 18% of the token's total DEX liquidity — a full exit would likely move the price.
+- USDT: position equals 15% of the token's total DEX liquidity — a full exit would likely move the price.
+- TOBY: position equals 6% of the token's total DEX liquidity — a full exit would likely move the price.
+- GRIFFAIN: position equals 10% of the token's total DEX liquidity — a full exit would likely move the price.
+- MOODENG: position equals 7% of the token's total DEX liquidity — a full exit would likely move the price.
+- EURC: position equals 45% of the token's total DEX liquidity — a full exit would likely move the price.
+- USELESS: position equals 16% of the token's total DEX liquidity — a full exit would likely move the price.
+- DRIFT: position equals 8% of the token's total DEX liquidity — a full exit would likely move the price.
+- Bonk: position equals 7% of the token's total DEX liquidity — a full exit would likely move the price.
+- JLP: position equals 49% of the token's total DEX liquidity — a full exit would likely move the price.
+- ORCA: position equals 10% of the token's total DEX liquidity — a full exit would likely move the price.
+- TRUMP: position equals 38% of the token's total DEX liquidity — a full exit would likely move the price.
+- HYPE: position equals 6% of the token's total DEX liquidity — a full exit would likely move the price.
+- wNEAR: position equals 12% of the token's total DEX liquidity — a full exit would likely move the price.
+- PYTH: position equals 12% of the token's total DEX liquidity — a full exit would likely move the price.
+- GRASS: position equals 64% of the token's total DEX liquidity — a full exit would likely move the price.
+- HNT: position equals 20% of the token's total DEX liquidity — a full exit would likely move the price.
+- WETH: position equals 87% of the token's total DEX liquidity — a full exit would likely move the price.
+- NAKMAK: position equals 161% of the token's total DEX liquidity — a full exit would likely move the price.
+- WLFI: position equals 9% of the token's total DEX liquidity — a full exit would likely move the price.
+- JUP: position equals 9% of the token's total DEX liquidity — a full exit would likely move the price.
+- XMAS: position equals 63586% of the token's total DEX liquidity — a full exit would likely move the price.
+- ALCH: position equals 6% of the token's total DEX liquidity — a full exit would likely move the price.
+- cbBTC: position equals 8% of the token's total DEX liquidity — a full exit would likely move the price.
+- pippin: position equals 9% of the token's total DEX liquidity — a full exit would likely move the price.
+- JTO: position equals 22% of the token's total DEX liquidity — a full exit would likely move the price.
+- HYPER: position equals 29709534% of the token's total DEX liquidity — a full exit would likely move the price.
+- Fartcoin: position equals 6% of the token's total DEX liquidity — a full exit would likely move the price.
+- AMZN: position equals 19% of the token's total DEX liquidity — a full exit would likely move the price.
+- HIMS: position equals 51% of the token's total DEX liquidity — a full exit would likely move the price.
+- MRVL: position equals 7% of the token's total DEX liquidity — a full exit would likely move the price.
+- GLDx: position equals 9% of the token's total DEX liquidity — a full exit would likely move the price.
+- AAPLx: position equals 11% of the token's total DEX liquidity — a full exit would likely move the price.
+- HOOD: position equals 57% of the token's total DEX liquidity — a full exit would likely move the price.
+- ANTx: position equals 91% of the token's total DEX liquidity — a full exit would likely move the price.
+- COINx: position equals 15% of the token's total DEX liquidity — a full exit would likely move the price.
+- HOLO: position equals 29% of the token's total DEX liquidity — a full exit would likely move the price.
+- MUx: position equals 25% of the token's total DEX liquidity — a full exit would likely move the price.
+- MSTRx: position equals 6% of the token's total DEX liquidity — a full exit would likely move the price.
+- MSFT: position equals 8% of the token's total DEX liquidity — a full exit would likely move the price.
+- GOOGL: position equals 7% of the token's total DEX liquidity — a full exit would likely move the price.
+- MCDx: position equals 16% of the token's total DEX liquidity — a full exit would likely move the price.
+- SPY: position equals 12% of the token's total DEX liquidity — a full exit would likely move the price.
+- DJT: position equals 12% of the token's total DEX liquidity — a full exit would likely move the price.
+- BE: position equals 41% of the token's total DEX liquidity — a full exit would likely move the price.
+- AVGO: position equals 38% of the token's total DEX liquidity — a full exit would likely move the price.
+- AAPL: position equals 13% of the token's total DEX liquidity — a full exit would likely move the price.
+- QQQ: position equals 13% of the token's total DEX liquidity — a full exit would likely move the price.
+- HOODx: position equals 14% of the token's total DEX liquidity — a full exit would likely move the price.
+- AMZNx: position equals 11% of the token's total DEX liquidity — a full exit would likely move the price.
+- MSFTx: position equals 19% of the token's total DEX liquidity — a full exit would likely move the price.
+- MU: position equals 7% of the token's total DEX liquidity — a full exit would likely move the price.
+- ANT: position equals 12% of the token's total DEX liquidity — a full exit would likely move the price.
+- GOOGLx: position equals 7% of the token's total DEX liquidity — a full exit would likely move the price.
+- SNDKx: position equals 4158% of the token's total DEX liquidity — a full exit would likely move the price.
+- RDDT: position equals 79% of the token's total DEX liquidity — a full exit would likely move the price.
+- INTC: position equals 17% of the token's total DEX liquidity — a full exit would likely move the price.
+- AVGOx: position equals 24% of the token's total DEX liquidity — a full exit would likely move the price.
+- SNDK: position equals 28% of the token's total DEX liquidity — a full exit would likely move the price.
+- AMD: position equals 13% of the token's total DEX liquidity — a full exit would likely move the price.
+- SPYx: position equals 6% of the token's total DEX liquidity — a full exit would likely move the price.
+- TTWO: position equals 10% of the token's total DEX liquidity — a full exit would likely move the price.
+- SPCXx: position equals 9% of the token's total DEX liquidity — a full exit would likely move the price.
+- INTCx: position equals 29% of the token's total DEX liquidity — a full exit would likely move the price.
+- NFLX: position equals 8% of the token's total DEX liquidity — a full exit would likely move the price.
+- AMDx: position equals 164% of the token's total DEX liquidity — a full exit would likely move the price.
+- CBRS: position equals 25% of the token's total DEX liquidity — a full exit would likely move the price.
+- NVDA: position equals 21% of the token's total DEX liquidity — a full exit would likely move the price.
+- BTC: position equals 51% of the token's total DEX liquidity — a full exit would likely move the price.
+- 2084 token(s) could not be priced (no liquid pool found). Unpriced tokens are often look-alike or abandoned assets — verify before interacting.
+
+## Unpriced tokens
+Tokens with no CoinGecko price/liquidity data
+Mint                                         | Amount     
+---------------------------------------------+------------
+AgUccLVurLASamXQRXro78WWKxBYCkZ8bS4cSZNQsT5q | 999        
+CiJ9BFkKNwFbGf84oadAeV3BeoRv1mYo8T3vzCovpump | 8888       
+2KUqrup3shMRj7ixX7KGpgvQjYJ3YSBXuTYg9qQGZEDE | 215281     
+FpAmv7AZHX4HDTkBEnVrMTgvFweK6egRCnn5RSTRADBg | 222        
+7iLqZ87kJDqBoeG6vGYN6vWqbvBqxce9wSALtLRMgNhx | 30223      
+78sbodGKFxCesckpZ5vtNqJTYWcJvMnTFtpsKVynJG9E | 2.67874e+10
+BE3TJGD3YppbD6K6rtWJAFejJCqrfLXT9DDzuiM96Yyw | 1.3e+07    
+J2aH6U9yM3abtkFoqfN84uPsdMPrvriRqfQcTmF9pump | 100        
+FYsZMBxN9yHxxgKo6rkvsaXXWYx6QnaArpAMortUZEjz | 9          
+85aMEMsVZg4Vd1Azrzh3ivPfoAvdQsK9Lr44EovZpump | 10000      
+iCDuZuH2KSQa6AK4HwGtsksmhXuHGKL5MVeYtM71phn  | 1          
+55Rk4W68sLMSNgCNEywF88XnisZckXJQdLpjC7Zemoon | 300000     
+JDguM6f7eWVvUS5idSgovvcJctUi4oeqvMBu33ojpump | 2100       
+F5yBy9e5QxdFencdMoMra4r8yysR2ZgkSSsA3SMfZLJd | 67.67      
+kM5sUBQ6n5KopQ96nugZkzPPFeGGuGy1UAj6zQBjtu2  | 180766     
+GPT1A6JGV4yzDCBrZDLzsyqMCrBXcJP4sNEdDWAEWff1 | 40.97      
+84NPrAjwoTCEGxsp7zJqvMrvo3R8w4mN9wga8Yokpump | 1762.37    
+B2KD6TsyCSqdzwq4ykUYvB2u9UumG5LsK7KbY9hLEkgu | 1.6691e+06 
+EoSrEJzbUqkHz71EnVtQi7mprNF17cUqzBJFh4bxmoon | 777777     
+3bS8iwr9HmAQBNAhySZXgCUYo3Ra9wJo7La9mkdhpump | 36         
+
+## Sources
+[S1] Solana JSON-RPC (read-only) · getTokenAccountsByOwner + getBalance via https://api.mainnet-beta.solana.com · fetched 2026-12-08T07:35:46Z
+[S2] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/multi/4cEeVAydhApiwFCL3BLM9dgr5xJTvgBYZSqTyULTcXsK,DEXSF1jH6hxhCuLu9sNgqHQ99e4935AEq2ndRSoktmXw,CyMY26zJAceeiVAGt413KeP5iWY6JmHynvfdsjN2rg4z,XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB,SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3,7zzctuMyFFMpMBAxpSR4Lvr6TyZa5W3zYWsYQTW2EFqT,atadE5drQBjk9uvAGmcADHA1Wfg8mRCY2GC9QmLpump,EPH3fykJyHB2MWi7bVuHVxfLEzN5seRADxoXXJUJp5GP,wazaa7bThYUd6rZmoj6pqGfDWuHKqgihovDCSBn3N3U,So11111111111111111111111111111111111111112 · fetched 2026-12-08T07:38:51Z
+
+LongTail Scout is a research tool, not financial advice. Scores are rule-based heuristics over public market data; always verify contract addresses and do your own research before trading.

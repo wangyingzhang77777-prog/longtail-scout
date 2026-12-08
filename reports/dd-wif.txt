@@ -1,0 +1,86 @@
+Due-diligence memo — dogwifhat
+$WIF · Solana mint EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm · mode: public dev mode (no API key)
+Generated 2026-12-08T07:15:38Z UTC · Market & onchain data powered by CoinGecko API.
+
+## Snapshot
+Price: $0.1243 [S1]
+Market cap: $124.15M [S1]
+Fully diluted valuation: $124.14M [S1]
+Total DEX liquidity: $2.42M [S1]
+24h volume (all pools): $348.0K [S1]
+24h price change (top pool): -1.37% [S1]
+1h / 6h change: +0.26% / -0.12% [S1]
+CoinGecko coin id: dogwifcoin [S2]
+Explorer: https://solscan.io/token/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm
+
+## Safety flags
+Mint authority: renounced [S2]
+Freeze authority: renounced [S2]
+Honeypot flag: unknown [S2]
+GT Score: 84.0/100 [S2]
+GT verified: True [S2]
+Developer holding: 0.00% [S2]
+Independent Solana RPC verification [S4]: mint authority renounced, freeze authority renounced, decimals 6. RPC and CoinGecko agree.
+
+## Holder concentration
+Holder count: 264,977 [S2]
+Top 10 wallets: 45.10% [S2]
+Wallets 11–20: 11.10% [S2]
+Wallets 21–40: 14.08% [S2]
+All other wallets: 29.71% [S2]
+Per-wallet holder list needs the Analyst top_holders endpoint; distribution above is from token info.
+
+## Liquidity pools
+Top pools by liquidity [S1]
+Pool          | DEX      | Liquidity | 24h volume | 24h change | Age     | Buys/Sells 24h
+--------------+----------+-----------+------------+------------+---------+---------------
+$WIF / SOL    | raydium  | $3.44M    | $245.8K    | -1.37%     | 1113.5d | 1,202/1,053   
+$WIF / SOL    | orca     | $88.3K    | $87.6K     | -1.30%     | 221.3d  | 4,365/4,487   
+LILWIF / $WIF | pump-fun | $2.3K     | $7.4K      | -1.04%     | 24.3h   | 225/115       
+
+## Price action (24h, hourly)
+Top-pool hourly closes, last 24h [S3]
+24h high: $0.1273 [S3]
+24h low: $0.1218 [S3]
+Drawdown from 24h high: -2.35% [S3]
+24h change (open→close): -1.26% [S3]
+
+## Comparables
+Category peers from CoinGecko category 'Solana Meme' (top 10 by market cap) [S6]. Subject token: $WIF at $124.15M market cap.
+Symbol           | Price         | Market cap | 24h volume | 24h change
+-----------------+---------------+------------+------------+-----------
+TRUMP            | $0.7579       | $230.29M   | $74.78M    | +1.94%    
+PENGU            | $0.00338783   | $212.95M   | $48.22M    | -4.77%    
+BONK             | $0.00000194   | $170.97M   | $20.27M    | +0.05%    
+WIF ← this token | $0.124        | $123.89M   | $31.82M    | -1.38%    
+USELESS          | $0.0815       | $81.53M    | $8.12M     | +2.10%    
+FARTCOIN         | $0.0604       | $60.36M    | $9.27M     | -1.31%    
+DOG              | $0.0005981    | $59.73M    | $374.7K    | -4.91%    
+MELANIA          | $0.0437       | $43.70M    | $4.67M     | +2.73%    
+BABYDOGE         | $0.0000000002 | $39.72M    | $1.01M     | -2.34%    
+BAN              | $0.0379       | $37.86M    | $2.40M     | -1.84%    
+
+## Safety score & verdict
+Safety score: 90.4/100 — Lower risk (9/9 factors scored)
+  Liquidity depth: 20/20 — total DEX liquidity $2.42M across tracked pools
+  Mint authority: 10/10 — authority renounced (reported as 'no')
+  Freeze authority: 10/10 — authority renounced (reported as 'no')
+  Holder concentration: 7/15 — top 10 wallets hold 45.1% of supply, 264,977 holders
+  GT Score (CoinGecko): 8.4/10 — GT Score 84.0/100 (pool health, activity, holder quality composite)
+  Track record (pool age): 10/10 — oldest tracked pool is 1113.5d old
+  Volume/liquidity turnover: 10/10 — 24h volume $348.0K is 0.14x total liquidity $2.42M
+  Buy/sell flow balance: 8/8 — top pool 24h: 1,202 buys vs 1,053 sells (53% buys)
+  24h drawdown from high: 7/7 — price is -2.35% below the 24h high (hourly OHLCV, top pool)
+$WIF scores 90.4/100 (lower risk) under LongTail Scout's transparent rule set (9/9 factors scored).
+Watch items:
+- Top-10 concentration is elevated — watch large-wallet moves.
+
+## Sources
+[S1] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm · fetched 2026-12-08T07:15:34Z
+[S2] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/info · fetched 2026-12-08T07:15:36Z
+[S3] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/pools/EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx/ohlcv/hour · fetched 2026-12-08T07:15:38Z
+[S4] Solana JSON-RPC (read-only) · getAccountInfo via https://api.mainnet-beta.solana.com · fetched 2026-12-08T07:15:38Z
+[S5] CoinGecko API (public, no key) · GET /coins/dogwifcoin · fetched 2026-12-08T07:15:40Z
+[S6] CoinGecko API (public, no key) · GET /coins/markets · fetched 2026-12-08T07:15:44Z
+
+LongTail Scout is a research tool, not financial advice. Scores are rule-based heuristics over public market data; always verify contract addresses and do your own research before trading.

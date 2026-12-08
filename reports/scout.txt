@@ -1,0 +1,44 @@
+New-pool scout — Solana long tail
+1 candidates passed screening · 37 filtered out · mode: public dev mode (no API key)
+Generated 2026-12-08T07:17:44Z UTC · Market & onchain data powered by CoinGecko API.
+
+## Screening rules
+Universe: new-pools feed with identical local rules (megafilter needs an Analyst key). [S1]
+Rules: liquidity ≥ $5.0K; 24h volume ≥ $1.0K; pool age ≤ 72h; top-10 holders ≤ 70%. Survivors are scored with the same transparent 9-factor engine as the DD memo.
+
+## Watchlist (ranked by safety score)
+Token | Score                | Liquidity | 24h volume | 24h change | Pool age | Flags                  
+------+----------------------+-----------+------------+------------+----------+------------------------
+APE   | 56.2 (Moderate risk) | $78.4K    | $3.7K      | +1.59%     | 2m       | LOW_GT_SCORE, BRAND_NEW
+APE (55tT2hftEk9LrTbWgHjB1iKgsZd13PzY6xcVDK8FN3Kb) — why it passed: [S2] [S3]
+- Mint authority: authority renounced (reported as 'no')
+- Freeze authority: authority renounced (reported as 'no')
+- Buy/sell flow balance: top pool 24h: 7 buys vs 3 sells (70% buys)
+- pool APE / SOL on pumpswap, liquidity $78.4K, 24h volume $3.7K, age 2m
+- ⚠ LOW_GT_SCORE: CoinGecko GT Score under 40 — weak pool health/activity composite.
+- ⚠ BRAND_NEW: Oldest pool is under 1 hour old — no track record yet.
+
+## Filtered out (sample)
+Showing 10 of 37 filtered pools
+Pool            | Reason                             
+----------------+------------------------------------
+MEMESTONK / SOL | liquidity n/a below floor $5.0K    
+mayhem / SOL    | liquidity n/a below floor $5.0K    
+SATINU / SOL    | liquidity $102.54 below floor $5.0K
+mayhem / SOL    | liquidity $1.3K below floor $5.0K  
+德德 / SOL        | liquidity $1.4K below floor $5.0K  
+GT$$$$$AA / SOL | liquidity $132.96 below floor $5.0K
+mayhem / SOL    | liquidity $1.0K below floor $5.0K  
+dede / SOL      | liquidity $1.6K below floor $5.0K  
+Observer / ANT  | liquidity $3.2K below floor $5.0K  
+mayhem / SOL    | liquidity $969.45 below floor $5.0K
+
+## State
+Watchlist saved to /home/hatch/.longtail_scout/watchlist.json for tomorrow's brief recheck.
+
+## Sources
+[S1] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/new_pools · fetched 2026-12-08T07:17:39Z
+[S2] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/55tT2hftEk9LrTbWgHjB1iKgsZd13PzY6xcVDK8FN3Kb · fetched 2026-12-08T07:17:41Z
+[S3] CoinGecko onchain data via public GeckoTerminal mirror (dev mode, no key) · GET /onchain/networks/solana/tokens/55tT2hftEk9LrTbWgHjB1iKgsZd13PzY6xcVDK8FN3Kb/info · fetched 2026-12-08T07:17:44Z
+
+LongTail Scout is a research tool, not financial advice. Scores are rule-based heuristics over public market data; always verify contract addresses and do your own research before trading.
